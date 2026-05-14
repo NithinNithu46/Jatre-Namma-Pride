@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jatre-Namma</string>
+    <string name="app_tagline">Digital Guide to Village Fair</string>
+    <string name="schedule">Schedule</string>
+    <string name="lost_found">Lost &amp; Found</string>
+    <string name="map">Map</string>
+    <string name="safety">Safety</string>
+    <string name="stories">Stories</string>
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="no_events">No events found</string>
+    <string name="ongoing">Ongoing</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="completed">Completed</string>
+    <string name="active">Active</string>
+    <string name="resolved">Resolved</string>
+    <string name="report_lost">Report Lost Item</string>
+    <string name="mark_resolved">Mark as Resolved</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="cultural_stories">Cultural Stories</string>
+    <string name="parking_info">Parking Info</string>
+    <string name="first_aid">First Aid</string>
+    <string name="food_stalls">Food Stalls</string>
+</resources>

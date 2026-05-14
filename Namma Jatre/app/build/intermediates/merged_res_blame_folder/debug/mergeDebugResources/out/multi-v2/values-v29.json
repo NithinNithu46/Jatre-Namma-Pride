@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jatrenamma.app-mergeDebugResources-86:/values-v29/values-v29.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\KEDARALINGA K S\\.gradle\\caches\\8.13\\transforms\\5dcd7beed969f19287ad2c69a23db85a\\transformed\\core-splashscreen-1.0.1\\res\\values-v29\\values-v29.xml",
+                    "from": {
+                        "startLines": "2,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,374",
+                        "endLines": "6,8",
+                        "endColumns": "12,12",
+                        "endOffsets": "369,464"
+                    }
+                }
+            ]
+        }
+    ]
+}
